@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" width="1000" height="800">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&amp;display=swap');
+        .grid-title { font-family: 'Space Mono', monospace; font-size: 20px; font-weight: 700; fill: #F5F7FA; }
+        .grid-subtitle { font-family: 'Space Mono', monospace; font-size: 12px; fill: #00B4D8; letter-spacing: 0.1em; text-transform: uppercase; }
+        .grid-dim { font-family: 'Space Mono', monospace; font-size: 11px; fill: #A1A7AE; }
+        .grid-token { font-family: 'Space Mono', monospace; font-size: 11px; fill: #00B4D8; }
+        .callout-title { font-family: 'Space Mono', monospace; font-size: 13px; font-weight: 700; fill: #F5F7FA; }
+        .callout-body { font-family: 'Space Mono', monospace; font-size: 11px; fill: #A1A7AE; }
+    </style>
+    
+    <rect width="1000" height="800" fill="#0A1128" />
+    
+    <!-- Top Header -->
+    <text x="50" y="55" class="grid-title">TECHNOCORE MARK // CONSTRUCTION &amp; GEOMETRIC STANDARDS</text>
+    <text x="50" y="78" class="grid-subtitle">FLOP NETWORK COMPUTATIONAL ARCHITECTURE · 8×8 MODULAR GRID SPECIFICATION</text>
+    <line x1="50" y1="92" x2="950" y2="92" stroke="#232A3E" stroke-width="1.5" />
+    
+    <!-- Central Grid Canvas -->
+    <!-- 8x8 Modules on a 400x400 area (1 module = 50px) -->
+    <!-- Centered at x=80, y=140 -->
+    <g transform="translate(80, 140)">
+        <!-- 4X Clear Space Boundary Zone -->
+        <rect x="-60" y="-60" width="520" height="520" fill="#151D32" fill-opacity="0.3" stroke="#5C6670" stroke-dasharray="4,4" stroke-width="1" />
+        <text x="-50" y="-40" class="grid-dim" fill="#5C6670">4X CLEAR SPACE BOUNDARY</text>
+
+        <!-- Background 8x8 Grid Squares (50px each) -->
+        <g stroke="#232A3E" stroke-width="1" fill="none">
+            <!-- 8x8 grid cells -->
+            <rect x="0" y="0" width="50" height="50" /><rect x="50" y="0" width="50" height="50" /><rect x="100" y="0" width="50" height="50" /><rect x="150" y="0" width="50" height="50" /><rect x="200" y="0" width="50" height="50" /><rect x="250" y="0" width="50" height="50" /><rect x="300" y="0" width="50" height="50" /><rect x="350" y="0" width="50" height="50" /><rect x="0" y="50" width="50" height="50" /><rect x="50" y="50" width="50" height="50" /><rect x="100" y="50" width="50" height="50" /><rect x="150" y="50" width="50" height="50" /><rect x="200" y="50" width="50" height="50" /><rect x="250" y="50" width="50" height="50" /><rect x="300" y="50" width="50" height="50" /><rect x="350" y="50" width="50" height="50" /><rect x="0" y="100" width="50" height="50" /><rect x="50" y="100" width="50" height="50" /><rect x="100" y="100" width="50" height="50" /><rect x="150" y="100" width="50" height="50" /><rect x="200" y="100" width="50" height="50" /><rect x="250" y="100" width="50" height="50" /><rect x="300" y="100" width="50" height="50" /><rect x="350" y="100" width="50" height="50" /><rect x="0" y="150" width="50" height="50" /><rect x="50" y="150" width="50" height="50" /><rect x="100" y="150" width="50" height="50" /><rect x="150" y="150" width="50" height="50" /><rect x="200" y="150" width="50" height="50" /><rect x="250" y="150" width="50" height="50" /><rect x="300" y="150" width="50" height="50" /><rect x="350" y="150" width="50" height="50" /><rect x="0" y="200" width="50" height="50" /><rect x="50" y="200" width="50" height="50" /><rect x="100" y="200" width="50" height="50" /><rect x="150" y="200" width="50" height="50" /><rect x="200" y="200" width="50" height="50" /><rect x="250" y="200" width="50" height="50" /><rect x="300" y="200" width="50" height="50" /><rect x="350" y="200" width="50" height="50" /><rect x="0" y="250" width="50" height="50" /><rect x="50" y="250" width="50" height="50" /><rect x="100" y="250" width="50" height="50" /><rect x="150" y="250" width="50" height="50" /><rect x="200" y="250" width="50" height="50" /><rect x="250" y="250" width="50" height="50" /><rect x="300" y="250" width="50" height="50" /><rect x="350" y="250" width="50" height="50" /><rect x="0" y="300" width="50" height="50" /><rect x="50" y="300" width="50" height="50" /><rect x="100" y="300" width="50" height="50" /><rect x="150" y="300" width="50" height="50" /><rect x="200" y="300" width="50" height="50" /><rect x="250" y="300" width="50" height="50" /><rect x="300" y="300" width="50" height="50" /><rect x="350" y="300" width="50" height="50" /><rect x="0" y="350" width="50" height="50" /><rect x="50" y="350" width="50" height="50" /><rect x="100" y="350" width="50" height="50" /><rect x="150" y="350" width="50" height="50" /><rect x="200" y="350" width="50" height="50" /><rect x="250" y="350" width="50" height="50" /><rect x="300" y="350" width="50" height="50" /><rect x="350" y="350" width="50" height="50" />
+        </g>
+        
+        <!-- Module Axis Indicators -->
+        <g class="grid-dim" fill="#5C6670">
+            <text x="20" y="-10">1M</text><text x="70" y="-10">2M</text><text x="120" y="-10">3M</text><text x="170" y="-10">4M</text><text x="220" y="-10">5M</text><text x="270" y="-10">6M</text><text x="320" y="-10">7M</text><text x="370" y="-10">8M</text>
+            <text x="-30" y="30">1M</text><text x="-30" y="80">2M</text><text x="-30" y="130">3M</text><text x="-30" y="180">4M</text><text x="-30" y="230">5M</text><text x="-30" y="280">6M</text><text x="-30" y="330">7M</text><text x="-30" y="380">8M</text>
+        </g>
+        
+        <!-- 45-degree Chamfer Angle Guidelines -->
+        <line x1="0" y1="100" x2="100" y2="0" stroke="#0466C8" stroke-width="1.5" stroke-dasharray="3,3" />
+        <line x1="300" y1="0" x2="400" y2="100" stroke="#0466C8" stroke-width="1.5" stroke-dasharray="3,3" />
+        <line x1="400" y1="300" x2="300" y2="400" stroke="#0466C8" stroke-width="1.5" stroke-dasharray="3,3" />
+        <line x1="100" y1="400" x2="0" y2="300" stroke="#0466C8" stroke-width="1.5" stroke-dasharray="3,3" />
+        
+        <text x="12" y="45" class="grid-token">45°</text>
+        <text x="365" y="45" class="grid-token">45°</text>
+        <text x="365" y="380" class="grid-token">45°</text>
+        <text x="12" y="380" class="grid-token">45°</text>
+
+        <!-- Actual Logo Mark rendered at 5.0 scale (400x400) -->
+        <g opacity="0.95">
+            
+    <g transform="translate(0, 0) scale(5.0)" fill="#00B4D8">
+        <!-- Top Communication Transceiver (Signal Bus & T-Crossbar) -->
+        <path d="M 21 2 
+                 L 59 2 
+                 L 78 21 
+                 L 78 26 
+                 L 64 26 
+                 L 64 16 
+                 L 46 16 
+                 L 46 26 
+                 L 34 26 
+                 L 34 16 
+                 L 16 16 
+                 L 16 26 
+                 L 2 26 
+                 L 2 21 
+                 Z" />
+        
+        <!-- Left Memory Register (KV State Block A) -->
+        <path d="M 2 30 
+                 L 16 30 
+                 L 16 28 
+                 L 27 28 
+                 L 27 50 
+                 L 16 50 
+                 L 16 48 
+                 L 2 48 
+                 Z" />
+
+        <!-- Right Memory Register (KV State Block B) -->
+        <path d="M 78 30 
+                 L 64 30 
+                 L 64 28 
+                 L 53 28 
+                 L 53 50 
+                 L 64 50 
+                 L 64 48 
+                 L 78 48 
+                 Z" />
+
+        <!-- Central Core Pulse Nodes (Inside / Around Aperture Perimeter) -->
+        <!-- Center Aperture is (30,30) to (50,50) - strictly kept void for background ground! -->
+        <path d="M 37 30 L 43 30 L 43 34 L 37 34 Z" />
+        <path d="M 37 46 L 43 46 L 43 50 L 37 50 Z" />
+
+        <!-- Bottom Commerce & Settlement Foundation (Dual Symmetrical Conduits) -->
+        <!-- Bottom Left Gateway -->
+        <path d="M 2 52 
+                 L 16 52 
+                 L 16 62 
+                 L 34 62 
+                 L 34 52 
+                 L 46 52 
+                 L 46 62 
+                 L 64 62 
+                 L 64 52 
+                 L 78 52 
+                 L 78 59 
+                 L 59 78 
+                 L 46 78 
+                 L 46 66 
+                 L 34 66 
+                 L 34 78 
+                 L 21 78 
+                 L 2 59 
+                 Z" />
+    </g>
+    
+        </g>
+        
+        <!-- Center Aperture Indicator (2x2 modules = 100x100px at x=150, y=150) -->
+        <rect x="150" y="150" width="100" height="100" fill="none" stroke="#32D74B" stroke-width="2" stroke-dasharray="4,4" />
+        <text x="155" y="195" class="grid-token" fill="#32D74B">OPEN APERTURE</text>
+        <text x="160" y="215" class="grid-dim" fill="#32D74B">2M × 2M VOID</text>
+    </g>
+    
+    <!-- Right Callout Panel: Architectural Anatomy -->
+    <g transform="translate(640, 140)">
+        <rect width="310" height="580" rx="4" fill="#151D32" stroke="#232A3E" stroke-width="1" />
+        
+        <text x="20" y="35" class="callout-title">GEOMETRIC PRINCIPLES</text>
+        <line x1="20" y1="48" x2="290" y2="48" stroke="#232A3E" stroke-width="1" />
+        
+        <!-- Anatomy Item 1 -->
+        <g transform="translate(20, 65)">
+            <circle cx="6" cy="6" r="5" fill="#00B4D8" />
+            <text x="20" y="10" class="callout-title" font-size="12">1. COMMUNICATION HEADER</text>
+            <text x="20" y="28" class="callout-body">Top signal transceivers forming a</text>
+            <text x="20" y="44" class="callout-body">modular 'T' bar. Governs agent</text>
+            <text x="20" y="60" class="callout-body">messaging &amp; stream routing.</text>
+        </g>
+        
+        <!-- Anatomy Item 2 -->
+        <g transform="translate(20, 150)">
+            <circle cx="6" cy="6" r="5" fill="#32D74B" />
+            <text x="20" y="10" class="callout-title" font-size="12">2. MEMORY REGISTER &amp; VOID</text>
+            <text x="20" y="28" class="callout-body">Lateral KV storage blocks flanking</text>
+            <text x="20" y="44" class="callout-body">an open 2M×2M central aperture.</text>
+            <text x="20" y="60" class="callout-body">The ground substrate is always visible.</text>
+        </g>
+        
+        <!-- Anatomy Item 3 -->
+        <g transform="translate(20, 235)">
+            <circle cx="6" cy="6" r="5" fill="#0466C8" />
+            <text x="20" y="10" class="callout-title" font-size="12">3. COMMERCE &amp; SETTLEMENT</text>
+            <text x="20" y="28" class="callout-body">Symmetrical twin crypt-gateways</text>
+            <text x="20" y="44" class="callout-body">anchoring cryptographic verification</text>
+            <text x="20" y="60" class="callout-body">and state transaction channels.</text>
+        </g>
+        
+        <!-- Anatomy Item 4: Rules Summary -->
+        <g transform="translate(20, 320)">
+            <rect width="270" height="230" rx="3" fill="#0A1128" stroke="#232A3E" stroke-width="1" />
+            <text x="15" y="25" class="grid-subtitle">STRICT USAGE RULES</text>
+            
+            <text x="15" y="55" class="grid-dim">• Substrates: Base (#0A1128) or</text>
+            <text x="25" y="70" class="grid-dim">Ice White (#F5F7FA) ONLY.</text>
+            
+            <text x="15" y="95" class="grid-dim">• Clear Space: 4X minimum</text>
+            <text x="25" y="110" class="grid-dim">measured from artwork edges.</text>
+            
+            <text x="15" y="135" class="grid-dim">• Minimum Size: 120px logotype,</text>
+            <text x="25" y="150" class="grid-dim">24px standalone mark.</text>
+            
+            <text x="15" y="175" class="grid-dim">• Zero Ornamentation: No gradients,</text>
+            <text x="25" y="190" class="grid-dim">no drop shadows, no 3D bevels.</text>
+            
+            <text x="15" y="212" class="grid-dim">• Match by hex value, not eye.</text>
+        </g>
+    </g>
+</svg>

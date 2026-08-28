@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+    <rect width="512" height="512" fill="#0A1128" />
+    
+    <g transform="translate(64.0, 64.0) scale(4.8)" fill="#00B4D8">
+        <!-- Top Communication Transceiver (Signal Bus & T-Crossbar) -->
+        <path d="M 21 2 
+                 L 59 2 
+                 L 78 21 
+                 L 78 26 
+                 L 64 26 
+                 L 64 16 
+                 L 46 16 
+                 L 46 26 
+                 L 34 26 
+                 L 34 16 
+                 L 16 16 
+                 L 16 26 
+                 L 2 26 
+                 L 2 21 
+                 Z" />
+        
+        <!-- Left Memory Register (KV State Block A) -->
+        <path d="M 2 30 
+                 L 16 30 
+                 L 16 28 
+                 L 27 28 
+                 L 27 50 
+                 L 16 50 
+                 L 16 48 
+                 L 2 48 
+                 Z" />
+
+        <!-- Right Memory Register (KV State Block B) -->
+        <path d="M 78 30 
+                 L 64 30 
+                 L 64 28 
+                 L 53 28 
+                 L 53 50 
+                 L 64 50 
+                 L 64 48 
+                 L 78 48 
+                 Z" />
+
+        <!-- Central Core Pulse Nodes (Inside / Around Aperture Perimeter) -->
+        <!-- Center Aperture is (30,30) to (50,50) - strictly kept void for background ground! -->
+        <path d="M 37 30 L 43 30 L 43 34 L 37 34 Z" />
+        <path d="M 37 46 L 43 46 L 43 50 L 37 50 Z" />
+
+        <!-- Bottom Commerce & Settlement Foundation (Dual Symmetrical Conduits) -->
+        <!-- Bottom Left Gateway -->
+        <path d="M 2 52 
+                 L 16 52 
+                 L 16 62 
+                 L 34 62 
+                 L 34 52 
+                 L 46 52 
+                 L 46 62 
+                 L 64 62 
+                 L 64 52 
+                 L 78 52 
+                 L 78 59 
+                 L 59 78 
+                 L 46 78 
+                 L 46 66 
+                 L 34 66 
+                 L 34 78 
+                 L 21 78 
+                 L 2 59 
+                 Z" />
+    </g>
+    
+</svg>
