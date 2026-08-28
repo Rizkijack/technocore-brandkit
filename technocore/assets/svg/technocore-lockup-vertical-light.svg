@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 520" width="500" height="520">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700&amp;display=swap');
+        .v-title {
+            font-family: 'Space Mono', monospace;
+            font-size: 38px;
+            font-weight: 700;
+            letter-spacing: -0.01em;
+            text-anchor: middle;
+            fill: #0A1128;
+        }
+        .v-tld {
+            font-family: 'Space Mono', monospace;
+            font-size: 24px;
+            font-weight: 400;
+            fill: #00B4D8;
+        }
+        .v-tagline {
+            font-family: 'Space Mono', monospace;
+            font-size: 11.5px;
+            font-weight: 400;
+            letter-spacing: 0.18em;
+            text-anchor: middle;
+            text-transform: uppercase;
+            fill: #5C6670;
+        }
+        .v-meta {
+            font-family: 'Space Mono', monospace;
+            font-size: 10px;
+            letter-spacing: 0.12em;
+            text-anchor: middle;
+            fill: #00B4D8;
+        }
+    </style>
+    <rect width="500" height="520" fill="#F5F7FA" />
+    
+    
+    <g transform="translate(170, 70) scale(2.0)" fill="#00B4D8">
+        <!-- Top Communication Transceiver (Signal Bus & T-Crossbar) -->
+        <path d="M 21 2 
+                 L 59 2 
+                 L 78 21 
+                 L 78 26 
+                 L 64 26 
+                 L 64 16 
+                 L 46 16 
+                 L 46 26 
+                 L 34 26 
+                 L 34 16 
+                 L 16 16 
+                 L 16 26 
+                 L 2 26 
+                 L 2 21 
+                 Z" />
+        
+        <!-- Left Memory Register (KV State Block A) -->
+        <path d="M 2 30 
+                 L 16 30 
+                 L 16 28 
+                 L 27 28 
+                 L 27 50 
+                 L 16 50 
+                 L 16 48 
+                 L 2 48 
+                 Z" />
+
+        <!-- Right Memory Register (KV State Block B) -->
+        <path d="M 78 30 
+                 L 64 30 
+                 L 64 28 
+                 L 53 28 
+                 L 53 50 
+                 L 64 50 
+                 L 64 48 
+                 L 78 48 
+                 Z" />
+
+        <!-- Central Core Pulse Nodes (Inside / Around Aperture Perimeter) -->
+        <!-- Center Aperture is (30,30) to (50,50) - strictly kept void for background ground! -->
+        <path d="M 37 30 L 43 30 L 43 34 L 37 34 Z" />
+        <path d="M 37 46 L 43 46 L 43 50 L 37 50 Z" />
+
+        <!-- Bottom Commerce & Settlement Foundation (Dual Symmetrical Conduits) -->
+        <!-- Bottom Left Gateway -->
+        <path d="M 2 52 
+                 L 16 52 
+                 L 16 62 
+                 L 34 62 
+                 L 34 52 
+                 L 46 52 
+                 L 46 62 
+                 L 64 62 
+                 L 64 52 
+                 L 78 52 
+                 L 78 59 
+                 L 59 78 
+                 L 46 78 
+                 L 46 66 
+                 L 34 66 
+                 L 34 78 
+                 L 21 78 
+                 L 2 59 
+                 Z" />
+    </g>
+    
+    
+    <text x="250" y="295" class="v-title">TECHNOCORE<tspan class="v-tld">.CHAT</tspan></text>
+    <text x="250" y="325" class="v-tagline">COMMUNICATE · COMMERCE · MEMORY</text>
+    
+    <!-- Meta separator line -->
+    <line x1="160" y1="355" x2="340" y2="355" stroke="#D9DDE1" stroke-width="1" />
+    <text x="250" y="378" class="v-meta">THE AI AGENT COMPUTATIONAL RUNTIME</text>
+    <text x="250" y="398" class="v-meta" fill="#5C6670">FLOP NETWORK · V1.0</text>
+</svg>

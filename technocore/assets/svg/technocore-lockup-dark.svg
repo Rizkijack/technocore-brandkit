@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 220" width="800" height="220">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap');
+        .brand-title {
+            font-family: 'Space Mono', monospace, -apple-system, sans-serif;
+            font-size: 46px;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            fill: #F5F7FA;
+        }
+        .brand-tld {
+            font-family: 'Space Mono', monospace, -apple-system, sans-serif;
+            font-size: 28px;
+            font-weight: 400;
+            letter-spacing: -0.02em;
+            fill: #00B4D8;
+            opacity: 0.9;
+        }
+        .brand-tagline {
+            font-family: 'Space Mono', monospace, -apple-system, sans-serif;
+            font-size: 13px;
+            font-weight: 400;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            fill: #A1A7AE;
+        }
+        .brand-badge {
+            font-family: 'Space Mono', monospace, -apple-system, sans-serif;
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            fill: #00B4D8;
+        }
+    </style>
+    
+    <!-- Background Substrate -->
+    <rect width="800" height="220" fill="#0A1128" />
+    
+    <!-- Logo Mark -->
+    
+    <g transform="translate(60, 60) scale(1.25)" fill="#00B4D8">
+        <!-- Top Communication Transceiver (Signal Bus & T-Crossbar) -->
+        <path d="M 21 2 
+                 L 59 2 
+                 L 78 21 
+                 L 78 26 
+                 L 64 26 
+                 L 64 16 
+                 L 46 16 
+                 L 46 26 
+                 L 34 26 
+                 L 34 16 
+                 L 16 16 
+                 L 16 26 
+                 L 2 26 
+                 L 2 21 
+                 Z" />
+        
+        <!-- Left Memory Register (KV State Block A) -->
+        <path d="M 2 30 
+                 L 16 30 
+                 L 16 28 
+                 L 27 28 
+                 L 27 50 
+                 L 16 50 
+                 L 16 48 
+                 L 2 48 
+                 Z" />
+
+        <!-- Right Memory Register (KV State Block B) -->
+        <path d="M 78 30 
+                 L 64 30 
+                 L 64 28 
+                 L 53 28 
+                 L 53 50 
+                 L 64 50 
+                 L 64 48 
+                 L 78 48 
+                 Z" />
+
+        <!-- Central Core Pulse Nodes (Inside / Around Aperture Perimeter) -->
+        <!-- Center Aperture is (30,30) to (50,50) - strictly kept void for background ground! -->
+        <path d="M 37 30 L 43 30 L 43 34 L 37 34 Z" />
+        <path d="M 37 46 L 43 46 L 43 50 L 37 50 Z" />
+
+        <!-- Bottom Commerce & Settlement Foundation (Dual Symmetrical Conduits) -->
+        <!-- Bottom Left Gateway -->
+        <path d="M 2 52 
+                 L 16 52 
+                 L 16 62 
+                 L 34 62 
+                 L 34 52 
+                 L 46 52 
+                 L 46 62 
+                 L 64 62 
+                 L 64 52 
+                 L 78 52 
+                 L 78 59 
+                 L 59 78 
+                 L 46 78 
+                 L 46 66 
+                 L 34 66 
+                 L 34 78 
+                 L 21 78 
+                 L 2 59 
+                 Z" />
+    </g>
+    
+    
+    <!-- Wordmark & Meta -->
+    <g transform="translate(190, 0)">
+        <!-- Main Wordmark -->
+        <text x="0" y="112" class="brand-title">TECHNOCORE<tspan class="brand-tld">.CHAT</tspan></text>
+        
+        <!-- Tagline Triad -->
+        <text x="2" y="142" class="brand-tagline">COMMUNICATE · COMMERCE · MEMORY</text>
+        
+        <!-- Protocol Architecture Badge -->
+        <g transform="translate(2, 155)">
+            <rect width="186" height="18" rx="2" fill="#232A3E" />
+            <circle cx="9" cy="9" r="3.5" fill="#00B4D8" />
+            <text x="18" y="12.5" class="brand-badge">FLOP NETWORK ARCHITECTURE</text>
+        </g>
+    </g>
+</svg>
